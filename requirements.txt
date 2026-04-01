@@ -7,3 +7,4 @@ python-dotenv==1.2.1
 openai>=0.28.0
 tiktoken
 azure-ai-inference
+openclaw-sdk>=2.1.0
