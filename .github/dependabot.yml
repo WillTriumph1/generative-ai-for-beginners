@@ -2,13 +2,21 @@ version: 2
 updates:
   # For Python dependencies
   - package-ecosystem: "pip"
-    directory: "/" # Location of the requirements.txt file
+    directories: # Every folder with a requirements.txt file
+      - "/"
+      - "/06-text-generation-apps/python"
+      - "/08-building-search-applications/python"
+      - "/08-building-search-applications/scripts"
+      - "/09-building-image-applications"
     schedule:
       interval: "weekly"
 
   # For Node.js dependencies
   - package-ecosystem: "npm"
-    directory: "/" # Location of the package.json file
+    directories: # Every folder with a package.json file
+      - "/"
+      - "/*/js-githubmodels"
+      - "/*/typescript/*"
     schedule:
       interval: "weekly"
 
