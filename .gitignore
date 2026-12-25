@@ -121,6 +121,10 @@ celerybeat.pid
 
 # Environments
 .env
+.env.*
+!.env.copy
+*.pem
+*.key
 .venv
 env/
 venv/

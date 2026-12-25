@@ -25,9 +25,10 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
       - name: Check broken Paths
         id: check-broken-paths
-        uses: john0isaac/action-check-markdown@v1.1.0
+        uses: john0isaac/action-check-markdown@274ad7e69a147c37274e1a94fb01ddb175c57bed # v1.1.0
         with:
           command: check_broken_paths
           directory: ./
@@ -43,9 +44,10 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
       - name: Run Check paths tracking
         id: check-paths-tracking
-        uses: john0isaac/action-check-markdown@v1.1.0
+        uses: john0isaac/action-check-markdown@274ad7e69a147c37274e1a94fb01ddb175c57bed # v1.1.0
         with:
           command: check_paths_tracking
           directory: ./
@@ -61,9 +63,10 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
       - name: Run Check URLs tracking
         id: check-urls-tracking
-        uses: john0isaac/action-check-markdown@v1.1.0
+        uses: john0isaac/action-check-markdown@274ad7e69a147c37274e1a94fb01ddb175c57bed # v1.1.0
         with:
           command: check_urls_tracking
           directory: ./
@@ -79,9 +82,10 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
       - name: Run Check URLs Country Locale
         id: check-urls-locale
-        uses: john0isaac/action-check-markdown@v1.1.0
+        uses: john0isaac/action-check-markdown@274ad7e69a147c37274e1a94fb01ddb175c57bed # v1.1.0
         with:
           command: check_urls_locale
           directory: ./
@@ -96,9 +100,10 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
       - name: Run Check Broken URLs
         id: check-broken-urls
-        uses: john0isaac/action-check-markdown@v1.1.0
+        uses: john0isaac/action-check-markdown@274ad7e69a147c37274e1a94fb01ddb175c57bed # v1.1.0
         with:
           command: check_broken_urls
           directory: ./
